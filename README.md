@@ -1,14 +1,8 @@
-<div align="center">
-
-<img src="branding/header.svg" width="780" alt="Comic Fiesta Booking.">
-
 # Comic Fiesta Booking
-
-</div>
 
 Personal photography booking project for Comic Fiesta, built by Yui.
 
-[![Open booking site](https://img.shields.io/badge/live-booking_site-b92b39?style=for-the-badge)](https://okkyuii.github.io/comic-fiesta-booking/)
+[Open booking site ↗](https://okkyuii.github.io/comic-fiesta-booking/)
 
 ## About
 

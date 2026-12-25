@@ -1,4 +1,10 @@
+<div align="center">
+
+<img src="branding/header.svg" width="780" alt="Comic Fiesta Booking.">
+
 # Comic Fiesta Booking
+
+</div>
 
 Personal photography booking project for Comic Fiesta, built by Yui.
 
@@ -24,3 +30,4 @@ Firebase-backed functionality requires the appropriate existing Firebase project
 ## Status
 
 Personal project · Live site available.
+

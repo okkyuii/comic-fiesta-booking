@@ -1,5 +1,10 @@
 # Revision history
 
+## Revision 06 · 26 December 2026
+
+- Integrated the thank-you message into the existing midnight-blue login card with cyan, violet and gold accents, subtle original sparkle motion, and reduced-motion support.
+- Matched the repository banner to the website typography and palette. The private archive, organizer-only database access, and read-only grid are unchanged.
+
 ## Revision 05 · 26 December 2026
 
 - Restored the verified organizer's ability to switch between the read-only booking dashboard and archived date/time grid. No booking or editing controls are active.

@@ -1,5 +1,10 @@
 # Revision history
 
+## Revision 11 · 26 December 2026
+
+- Corrected the archive access screen title and sign-out button capitalization to “2026 Booking Archive” and “Sign Out”.
+- No functional, access-rule or booking data changes.
+
 ## Revision 10 · 26 December 2026
 
 - Matched the supplied visual reference for missing character and series: a centered muted em dash when both are absent, and muted em dashes for individual missing fields.

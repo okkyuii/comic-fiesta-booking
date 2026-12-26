@@ -1,5 +1,10 @@
 # Revision history
 
+## Revision 07 · 26 December 2026
+
+- Aligned gratitude and archive sign-in typography with the website's existing system font stack, refined headline weight and tracking, and tightened the layout and button proportions.
+- Matched the README's animated gratitude artwork to the refined presentation. Booking records, read-only grid and access rules remain unchanged.
+
 ## Revision 06 · 26 December 2026
 
 - Integrated the thank-you message into the existing midnight-blue login card with cyan, violet and gold accents, subtle original sparkle motion, and reduced-motion support.

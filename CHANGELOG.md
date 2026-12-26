@@ -1,5 +1,10 @@
 # Revision history
 
+## Revision 08 · 26 December 2026
+
+- Restored the original booking site sign-in layout and typography at the organizer's request; retained the gratitude artwork in this README.
+- Kept the private read-only booking dashboard and grid, missing-field placeholders, closed booking workflow, and database access restrictions unchanged.
+
 ## Revision 07 · 26 December 2026
 
 - Aligned gratitude and archive sign-in typography with the website's existing system font stack, refined headline weight and tracking, and tightened the layout and button proportions.

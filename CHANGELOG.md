@@ -1,5 +1,11 @@
 # Revision history
 
+## Revision 05 · 26 December 2026
+
+- Restored the verified organizer's ability to switch between the read-only booking dashboard and archived date/time grid. No booking or editing controls are active.
+- Added an original animated thank-you illustration to the public landing page and repository README, with a static fallback and reduced-motion support.
+- Existing booking data, missing fields, and Firebase restrictions remain unchanged.
+
 ## Revision 04 · 26 December 2026
 
 - Display a simple dash for missing character and series metadata in the private booking archive. Existing records and access rules remain unchanged.

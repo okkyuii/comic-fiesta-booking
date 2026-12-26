@@ -1,9 +1,11 @@
 <h1 align="center">Comic Fiesta Booking</h1>
 <p align="center"><strong>Make time for every frame.</strong><br>A compact photography session booking experience for Comic Fiesta 2026.</p>
 
-<p align="center"><img src="https://img.shields.io/badge/event-2026-8c526e?style=flat" alt="2026 event"> <img src="https://img.shields.io/badge/status-archive-98989f?style=flat" alt="Read-only archive"> <a href="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml"><img src="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml/badge.svg" alt="Build check"></a> <img src="https://img.shields.io/badge/revision-04-98989f?style=flat" alt="Revision 4"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-616161?style=flat" alt="MIT code license"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/event-2026-8c526e?style=flat" alt="2026 event"> <img src="https://img.shields.io/badge/status-archive-98989f?style=flat" alt="Read-only archive"> <a href="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml"><img src="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml/badge.svg" alt="Build check"></a> <img src="https://img.shields.io/badge/revision-05-98989f?style=flat" alt="Revision 5"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-616161?style=flat" alt="MIT code license"></a></p>
 
 <p align="center"><a href="https://okkyuii.github.io/comic-fiesta-booking/"><strong>View original project ↗</strong></a></p>
+
+<p align="center"><img src="assets/thank-you.svg" width="100%" alt="Thank you to everyone who visited, booked or shared Comic Fiesta 2026. You made every frame matter. With gratitude, Yui." /></p>
 
 ---
 
@@ -17,7 +19,7 @@ A personal photography tool for choosing a convention day and time slot, enterin
 | **Plan the session** | Request a one-hour cosplay photography shoot. |
 | **Send a request** | Share character, contact, and optional shoot details via an email form. |
 
-The event has passed. The 2026 booking workflow is now closed. Existing records are retained in a private, read-only archive for the organizer.
+The event has passed. The 2026 booking workflow is now closed. Existing records are retained in a private, read-only archive for the organizer, with both a dashboard and a date-by-date booking grid.
 
 ## Built for the web.
 
@@ -45,7 +47,7 @@ Use fictional data for development and screenshots. Do not submit real client in
 
 ---
 
-<p align="center"><sub>Comic Fiesta Booking · 2026 event archive · Revision 04</sub></p>
+<p align="center"><sub>Comic Fiesta Booking · 2026 event archive · Revision 05</sub></p>
 <p align="center"><sub>Independent photography project by Yui. Not an official Comic Fiesta service.</sub></p>
 
 Original software code is licensed under the [MIT License](LICENSE). Photographs, client data, branding and third-party assets are excluded.

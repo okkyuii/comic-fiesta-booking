@@ -1,5 +1,9 @@
 # Revision history
 
+## Revision 04 · 26 December 2026
+
+- Display a simple dash for missing character and series metadata in the private booking archive. Existing records and access rules remain unchanged.
+
 ## Revision 03 · 26 December 2026
 
 - The event site's private archive is now explicitly closed to new bookings, and organizer views require authorization from the database.

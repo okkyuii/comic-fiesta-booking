@@ -1,5 +1,10 @@
 # Revision history
 
+## Revision 10 · 26 December 2026
+
+- Matched the supplied visual reference for missing character and series: a centered muted em dash when both are absent, and muted em dashes for individual missing fields.
+- Kept all archived records, access restrictions, thank-you login and four-step organizer view unchanged.
+
 ## Revision 09 · 26 December 2026
 
 - Restored the preferred unified animated thank-you sign-in card from Revision 06.

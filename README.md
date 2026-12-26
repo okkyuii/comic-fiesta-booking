@@ -1,7 +1,7 @@
 <h1 align="center">Comic Fiesta Booking</h1>
 <p align="center"><strong>Make time for every frame.</strong><br>A compact photography session booking experience for Comic Fiesta 2026.</p>
 
-<p align="center"><img src="https://img.shields.io/badge/event-2026-8c526e?style=flat" alt="2026 event"> <img src="https://img.shields.io/badge/status-archive-98989f?style=flat" alt="Read-only archive"> <a href="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml"><img src="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml/badge.svg" alt="Build check"></a> <img src="https://img.shields.io/badge/revision-02-98989f?style=flat" alt="Revision 2"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-616161?style=flat" alt="MIT code license"></a></p>
+<p align="center"><img src="https://img.shields.io/badge/event-2026-8c526e?style=flat" alt="2026 event"> <img src="https://img.shields.io/badge/status-archive-98989f?style=flat" alt="Read-only archive"> <a href="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml"><img src="https://github.com/okkyuii/comic-fiesta-booking/actions/workflows/build-check.yml/badge.svg" alt="Build check"></a> <img src="https://img.shields.io/badge/revision-03-98989f?style=flat" alt="Revision 3"> <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-616161?style=flat" alt="MIT code license"></a></p>
 
 <p align="center"><a href="https://okkyuii.github.io/comic-fiesta-booking/"><strong>View original project ↗</strong></a></p>
 
@@ -45,7 +45,7 @@ Use fictional data for development and screenshots. Do not submit real client in
 
 ---
 
-<p align="center"><sub>Comic Fiesta Booking · 2026 event archive · Revision 02</sub></p>
+<p align="center"><sub>Comic Fiesta Booking · 2026 event archive · Revision 03</sub></p>
 <p align="center"><sub>Independent photography project by Yui. Not an official Comic Fiesta service.</sub></p>
 
 Original software code is licensed under the [MIT License](LICENSE). Photographs, client data, branding and third-party assets are excluded.

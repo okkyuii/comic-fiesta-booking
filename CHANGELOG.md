@@ -1,5 +1,11 @@
 # Revision history
 
+## Revision 03 · 26 December 2026
+
+- The event site's private archive is now explicitly closed to new bookings, and organizer views require authorization from the database.
+- Cleared private dialog state on account changes; missing character or series fields are labelled as not recorded.
+- Removed unnecessary administrator identity and form submission code from the current deployed frontend. Existing data was not changed.
+
 ## Revision 02 · 26 December 2026
 
 - Closed the finished convention's booking workflow.

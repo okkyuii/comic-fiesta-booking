@@ -1,5 +1,11 @@
 # Revision history
 
+## Revision 09 · 26 December 2026
+
+- Restored the preferred unified animated thank-you sign-in card from Revision 06.
+- Recreated the original four-step booking screen in the organizer archive: date selector, three-column slot grid, saved meetup map and read-only client details. Selecting a slot never writes records.
+- Firebase rules, existing bookings, and the admin dashboard remain unchanged.
+
 ## Revision 08 · 26 December 2026
 
 - Restored the original booking site sign-in layout and typography at the organizer's request; retained the gratitude artwork in this README.
